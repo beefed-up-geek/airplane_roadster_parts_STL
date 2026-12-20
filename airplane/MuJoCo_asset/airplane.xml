@@ -15,6 +15,7 @@
   <default class="ap_hull"><geom type="mesh" contype="512" conaffinity="0" group="3" density="0" condim="3" friction="0.5 0.01 0.0005" solref="0.004 1" solimp="0.95 0.99 0.001" rgba=".9 .8 .2 .3"/></default>
 </default></default>
   <asset>
+<mesh name="airplane_bolt_head_hull" vertex="-0.00915 0.00496472 0.0027 -0.00915 0.00496472 0.0152 -0.00915 -0.00496472 0.0027 -0.00915 -0.00496472 0.0152 -0.0090201 -0.00520776 0.0027 -0.0090201 -0.00520776 0.0152 -0.00887458 -0.00544177 0.0027 -0.00887458 -0.00544177 0.0152 -0.000275425 -0.0104065 0.0027 -0.000275425 -0.0104065 0.0152 0 -0.0104155 0.0027 0 -0.0104155 0.0152 0.000275425 -0.0104065 0.0027 0.000275425 -0.0104065 0.0152 0.00887458 -0.00544177 0.0027 0.00887458 -0.00544177 0.0152 0.0090201 -0.00520776 0.0027 0.0090201 -0.00520776 0.0152 0.00915 -0.00496472 0.0027 0.00915 -0.00496472 0.0152 0.00915 0.00496472 0.0027 0.00915 0.00496472 0.0152 0.0090201 0.00520776 0.0027 0.0090201 0.00520776 0.0152 0.00887458 0.00544177 0.0027 0.00887458 0.00544177 0.0152 0.000275425 0.0104065 0.0027 0.000275425 0.0104065 0.0152 0 0.0104155 0.0027 0 0.0104155 0.0152 -0.000275425 0.0104065 0.0027 -0.000275425 0.0104065 0.0152 -0.00887458 0.00544177 0.0027 -0.00887458 0.00544177 0.0152 -0.0090201 0.00520776 0.0027 -0.0090201 0.00520776 0.0152"/>
 <mesh name="fuselage__engine_red" file="fuselage__engine_red.stl" scale="0.001 0.001 0.001"/>
 <mesh name="fuselage__hub_gray" file="fuselage__hub_gray.stl" scale="0.001 0.001 0.001"/>
 <mesh name="fuselage__teal" file="fuselage__teal.stl" scale="0.001 0.001 0.001"/>
@@ -10288,7 +10289,7 @@
   </body>
   <body name="bolt_propeller" pos="0.0507936 0.000544 0" quat="0.5 0.5 0.5 0.5">
     <!-- solid shells: begin (gen/solid.py) -->
-    <geom class="ap_shell" name="shell_bolt_propeller_head" type="cylinder" size="0.0092 0.0062" pos="0 0 0.0090"/>
+    <geom class="ap_shell" name="shell_bolt_propeller_head" type="mesh" mesh="airplane_bolt_head_hull"/>
     <geom class="ap_shell" name="shell_bolt_propeller_flange" type="cylinder" size="0.011 0.00135" pos="0 0 0.00135"/>
     <!-- solid shells: end -->
     <inertial pos="-4.17704e-06 -1.01659e-05 -0.00364729" mass="0.005" fullinertia="9.39015e-07 9.38949e-07 2.19636e-07 -1.31168e-11 8.31412e-10 -8.9746e-10" />
@@ -13241,7 +13242,7 @@
   <geom class="ap_recess" name="bolt_1_floor" type="cylinder" size="0.008 0.0005" pos="0 0 0.0012"/>
   <site name="bolt_1_head" pos="0 0 0.0152" size="0.002" rgba="1 1 0 0"/>
   <site name="bolt_1_tip" pos="0 0 -0.0293" size="0.002" rgba="1 1 0 0"/>
-  <geom class="ap_bolt" name="bolt_1_c_head" size="0.0092 0.0062" pos="0 0 0.0090"/>
+  <geom class="ap_bolt" name="bolt_1_c_head" type="mesh" mesh="airplane_bolt_head_hull"/>
   <geom class="ap_bolt" name="bolt_1_c_flange" size="0.011 0.00135" pos="0 0 0.00135"/>
   <geom class="ap_bolt" name="bolt_1_c_shank" size="0.006 0.01465" pos="0 0 -0.01465"/>
 </body>
@@ -13260,7 +13261,7 @@
   <geom class="ap_recess" name="bolt_2_floor" type="cylinder" size="0.008 0.0005" pos="0 0 0.0012"/>
   <site name="bolt_2_head" pos="0 0 0.0152" size="0.002" rgba="1 1 0 0"/>
   <site name="bolt_2_tip" pos="0 0 -0.0293" size="0.002" rgba="1 1 0 0"/>
-  <geom class="ap_bolt" name="bolt_2_c_head" size="0.0092 0.0062" pos="0 0 0.0090"/>
+  <geom class="ap_bolt" name="bolt_2_c_head" type="mesh" mesh="airplane_bolt_head_hull"/>
   <geom class="ap_bolt" name="bolt_2_c_flange" size="0.011 0.00135" pos="0 0 0.00135"/>
   <geom class="ap_bolt" name="bolt_2_c_shank" size="0.006 0.01465" pos="0 0 -0.01465"/>
 </body>

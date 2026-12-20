@@ -1,0 +1,151 @@
+{
+ "model": "roadster",
+ "stand": {
+  "frame": "origin at the centre of the bottom face of the bolt block, +z up, holes on the x axis, the plate is longer towards +y, cut corner at +x +y (m)",
+  "holes_xyz_m": [
+   [
+    -0.045,
+    0,
+    0.034
+   ],
+   [
+    0.0,
+    0,
+    0.034
+   ],
+   [
+    0.045,
+    0,
+    0.034
+   ]
+  ],
+  "bolt_pose_in_hole": "bolt origin (flange underside) at the hole site, bolt axis = +z",
+  "bolt_head_top_z_m": 0.0492,
+  "base_plate_m": {
+   "x": [
+    -0.077,
+    0.077
+   ],
+   "y": [
+    -0.036,
+    0.056
+   ],
+   "thickness": 0.006
+  },
+  "mass_kg": 0.1091,
+  "mass_note": "estimate for PLA at about 20 % infill; replace by the weighed mass of the print",
+  "colour_rgb": [
+   0.48,
+   0.25,
+   0.8
+  ],
+  "size_m": [
+   0.154,
+   0.092,
+   0.036
+  ]
+ },
+ "drop": [
+  {
+   "bolt": "bolt_1",
+   "hole": 1,
+   "off_axis_mm": 0.04,
+   "above_seat_mm": -0.0,
+   "lean_deg": 0.0,
+   "ok": true
+  },
+  {
+   "bolt": "bolt_2",
+   "hole": 2,
+   "off_axis_mm": 0.04,
+   "above_seat_mm": -0.0,
+   "lean_deg": 0.0,
+   "ok": true
+  },
+  {
+   "bolt": "bolt_3",
+   "hole": 3,
+   "off_axis_mm": 0.07,
+   "above_seat_mm": -0.0,
+   "lean_deg": 0.0,
+   "ok": true
+  }
+ ],
+ "pick_and_put_back": [
+  {
+   "bolt": "bolt_2",
+   "fingers_close": "along the row",
+   "pinch_N": 20.0,
+   "bolt_lifted_mm": 80.0,
+   "stand_moved_by_the_pick_mm": 0.0,
+   "stand_moved_by_putting_back_mm": 0.01,
+   "other_bolts_stay_seated": true,
+   "after_putting_back": {
+    "off_axis_mm": 0.08,
+    "above_seat_mm": -0.0,
+    "lean_deg": 0.0
+   },
+   "ok": true
+  },
+  {
+   "bolt": "bolt_1",
+   "fingers_close": "across the row",
+   "pinch_N": 20.0,
+   "bolt_lifted_mm": 80.0,
+   "stand_moved_by_the_pick_mm": 0.0,
+   "stand_moved_by_putting_back_mm": 0.01,
+   "other_bolts_stay_seated": true,
+   "after_putting_back": {
+    "off_axis_mm": 0.19,
+    "above_seat_mm": -0.0,
+    "lean_deg": 0.0
+   },
+   "ok": true
+  }
+ ],
+ "push": {
+  "variant": "20 % infill",
+  "stand_with_bolts_g": 124.1,
+  "trials": [
+   {
+    "direction": "towards the back (+y)",
+    "pushed_bolt": "bolt_2",
+    "stand_slid_mm": 14.2,
+    "largest_tilt_deg": 0.16,
+    "tilt_afterwards_deg": 0.0,
+    "bolts_seated_afterwards": true,
+    "ok": true
+   },
+   {
+    "direction": "towards the front (-y)",
+    "pushed_bolt": "bolt_2",
+    "stand_slid_mm": 14.2,
+    "largest_tilt_deg": 0.09,
+    "tilt_afterwards_deg": 0.0,
+    "bolts_seated_afterwards": true,
+    "ok": true
+   },
+   {
+    "direction": "along the row (+x)",
+    "pushed_bolt": "bolt_1",
+    "stand_slid_mm": 13.0,
+    "largest_tilt_deg": 0.08,
+    "tilt_afterwards_deg": 0.0,
+    "bolts_seated_afterwards": true,
+    "ok": true
+   },
+   {
+    "direction": "along the row (-x)",
+    "pushed_bolt": "bolt_3",
+    "stand_slid_mm": 12.9,
+    "largest_tilt_deg": 0.17,
+    "tilt_afterwards_deg": 0.0,
+    "bolts_seated_afterwards": true,
+    "ok": true
+   }
+  ]
+ },
+ "warnings": 0,
+ "pass": true,
+ "wall_s": 39.8
+}

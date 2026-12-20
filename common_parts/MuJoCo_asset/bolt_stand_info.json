@@ -1,0 +1,45 @@
+{
+ "frame": "origin at the centre of the bottom face of the bolt block, +z up, holes on the x axis, the plate is longer towards +y, cut corner at +x +y (m)",
+ "holes_xyz_m": [
+  [
+   -0.045,
+   0,
+   0.034
+  ],
+  [
+   0.0,
+   0,
+   0.034
+  ],
+  [
+   0.045,
+   0,
+   0.034
+  ]
+ ],
+ "bolt_pose_in_hole": "bolt origin (flange underside) at the hole site, bolt axis = +z",
+ "bolt_head_top_z_m": 0.0492,
+ "base_plate_m": {
+  "x": [
+   -0.077,
+   0.077
+  ],
+  "y": [
+   -0.036,
+   0.056
+  ],
+  "thickness": 0.006
+ },
+ "mass_kg": 0.1091,
+ "mass_note": "estimate for PLA at about 20 % infill; replace by the weighed mass of the print",
+ "colour_rgb": [
+  0.48,
+  0.25,
+  0.8
+ ],
+ "size_m": [
+  0.154,
+  0.092,
+  0.036
+ ]
+}

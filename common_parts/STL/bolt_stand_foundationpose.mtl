@@ -1,0 +1,7 @@
+newmtl stand
+Kd 0.480 0.250 0.800
+Ka 0 0 0
+Ks 0.02 0.02 0.02
+Ns 10
+d 1
+illum 2

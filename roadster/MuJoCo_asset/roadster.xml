@@ -15,6 +15,7 @@
   <default class="roadster_hull"><geom type="mesh" contype="512" conaffinity="0" group="3" density="0" condim="3" friction="0.5 0.01 0.0005" solref="0.004 1" solimp="0.95 0.99 0.001" rgba=".9 .8 .2 .3"/></default>
 </default></default>
   <asset>
+<mesh name="roadster_bolt_head_hull" vertex="-0.00915 0.00496472 0.0027 -0.00915 0.00496472 0.0152 -0.00915 -0.00496472 0.0027 -0.00915 -0.00496472 0.0152 -0.0090201 -0.00520776 0.0027 -0.0090201 -0.00520776 0.0152 -0.00887458 -0.00544177 0.0027 -0.00887458 -0.00544177 0.0152 -0.000275425 -0.0104065 0.0027 -0.000275425 -0.0104065 0.0152 0 -0.0104155 0.0027 0 -0.0104155 0.0152 0.000275425 -0.0104065 0.0027 0.000275425 -0.0104065 0.0152 0.00887458 -0.00544177 0.0027 0.00887458 -0.00544177 0.0152 0.0090201 -0.00520776 0.0027 0.0090201 -0.00520776 0.0152 0.00915 -0.00496472 0.0027 0.00915 -0.00496472 0.0152 0.00915 0.00496472 0.0027 0.00915 0.00496472 0.0152 0.0090201 0.00520776 0.0027 0.0090201 0.00520776 0.0152 0.00887458 0.00544177 0.0027 0.00887458 0.00544177 0.0152 0.000275425 0.0104065 0.0027 0.000275425 0.0104065 0.0152 0 0.0104155 0.0027 0 0.0104155 0.0152 -0.000275425 0.0104065 0.0027 -0.000275425 0.0104065 0.0152 -0.00887458 0.00544177 0.0027 -0.00887458 0.00544177 0.0152 -0.0090201 0.00520776 0.0027 -0.0090201 0.00520776 0.0152"/>
 <mesh name="roadster_chassis" file="chassis.stl" scale="0.001 0.001 0.001"/>
 <mesh name="roadster_body" file="body.stl" scale="0.001 0.001 0.001"/>
 <mesh name="roadster_seat" file="seat.stl" scale="0.001 0.001 0.001"/>
@@ -16513,7 +16514,7 @@
   <geom class="roadster_recess" name="bolt_1_floor" type="cylinder" size="0.008 0.0005" pos="0 0 0.0012"/>
   <site name="bolt_1_head" pos="0 0 0.0152" size="0.002" rgba="1 1 0 0"/>
   <site name="bolt_1_tip" pos="0 0 -0.0293" size="0.002" rgba="1 1 0 0"/>
-  <geom class="roadster_bolt" name="bolt_1_c_head" size="0.0092 0.0062" pos="0 0 0.0090"/>
+  <geom class="roadster_bolt" name="bolt_1_c_head" type="mesh" mesh="roadster_bolt_head_hull"/>
   <geom class="roadster_bolt" name="bolt_1_c_flange" size="0.011 0.00135" pos="0 0 0.00135"/>
   <geom class="roadster_bolt" name="bolt_1_c_shank" size="0.006 0.01465" pos="0 0 -0.01465"/>
 </body>
@@ -16532,7 +16533,7 @@
   <geom class="roadster_recess" name="bolt_2_floor" type="cylinder" size="0.008 0.0005" pos="0 0 0.0012"/>
   <site name="bolt_2_head" pos="0 0 0.0152" size="0.002" rgba="1 1 0 0"/>
   <site name="bolt_2_tip" pos="0 0 -0.0293" size="0.002" rgba="1 1 0 0"/>
-  <geom class="roadster_bolt" name="bolt_2_c_head" size="0.0092 0.0062" pos="0 0 0.0090"/>
+  <geom class="roadster_bolt" name="bolt_2_c_head" type="mesh" mesh="roadster_bolt_head_hull"/>
   <geom class="roadster_bolt" name="bolt_2_c_flange" size="0.011 0.00135" pos="0 0 0.00135"/>
   <geom class="roadster_bolt" name="bolt_2_c_shank" size="0.006 0.01465" pos="0 0 -0.01465"/>
 </body>
@@ -16551,7 +16552,7 @@
   <geom class="roadster_recess" name="bolt_3_floor" type="cylinder" size="0.008 0.0005" pos="0 0 0.0012"/>
   <site name="bolt_3_head" pos="0 0 0.0152" size="0.002" rgba="1 1 0 0"/>
   <site name="bolt_3_tip" pos="0 0 -0.0293" size="0.002" rgba="1 1 0 0"/>
-  <geom class="roadster_bolt" name="bolt_3_c_head" size="0.0092 0.0062" pos="0 0 0.0090"/>
+  <geom class="roadster_bolt" name="bolt_3_c_head" type="mesh" mesh="roadster_bolt_head_hull"/>
   <geom class="roadster_bolt" name="bolt_3_c_flange" size="0.011 0.00135" pos="0 0 0.00135"/>
   <geom class="roadster_bolt" name="bolt_3_c_shank" size="0.006 0.01465" pos="0 0 -0.01465"/>
 </body>
