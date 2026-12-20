@@ -6,7 +6,7 @@
    "time_s": 1.84,
    "travel_mm": 11.29,
    "seat_gap_mm": -0.118,
-   "clamp_force_N": 42.46,
+   "clamp_force_N": 42.45,
    "time_trigger_to_seated_s": 1.19,
    "time_thread_caught_to_seated_s": 1.08,
    "spindle_rev_s_while_driving": 2.37,
@@ -20,23 +20,23 @@
    "socket": "socket_upper_wing",
    "turns_total": 1.65,
    "time_s": 1.47,
-   "travel_mm": 7.5,
-   "seat_gap_mm": -0.224,
-   "clamp_force_N": 25.27,
+   "travel_mm": 7.45,
+   "seat_gap_mm": -0.171,
+   "clamp_force_N": 29.15,
    "time_trigger_to_seated_s": 0.81,
    "time_thread_caught_to_seated_s": 0.73,
-   "spindle_rev_s_while_driving": 2.379,
-   "bolt_travel_speed_mm_s": 10.71,
-   "mm_per_turn": 4.502,
+   "spindle_rev_s_while_driving": 2.396,
+   "bolt_travel_speed_mm_s": 10.78,
+   "mm_per_turn": 4.498,
    "clutch_clicks_per_s": 15.8,
-   "spindle_rev_s_when_seated": 0.071,
+   "spindle_rev_s_when_seated": 0.073,
    "time_held_after_seated_s": 0.66
   }
  },
  "loose_parts": {
   "moved_mm_when_fuselage_lifted": {
-   "lower_wing": 0.0,
-   "upper_wing": 0.001,
+   "lower_wing": 0.002,
+   "upper_wing": 0.007,
    "bolt_1": 0.244,
    "bolt_2": 0.012
   },
@@ -46,50 +46,50 @@
  "lower_wing_on_bolt_1_alone": {
   "upside_down": {
    "shift_mm": 0.215,
-   "rot_deg": 0.369,
+   "rot_deg": 0.37,
    "clamp_N": 42.14
   },
   "right_side_up": {
    "shift_mm": 0.204,
-   "rot_deg": 0.433,
+   "rot_deg": 0.435,
    "clamp_N": 42.3
   }
  },
- "upper_wing_hole_off_post_axis_mm": 0.049,
+ "upper_wing_hole_off_post_axis_mm": 0.124,
  "captured_on_insertion": {
   "bolt_1": true,
   "bolt_2": true
  },
  "assembled_vs_reference_pose": {
   "lower_wing": {
-   "shift_mm": 0.224,
-   "rot_deg": 0.374
+   "shift_mm": 0.218,
+   "rot_deg": 0.136
   },
   "upper_wing": {
-   "shift_mm": 0.852,
-   "rot_deg": 0.987
+   "shift_mm": 0.873,
+   "rot_deg": 1.088
   }
  },
  "flip_shake": {
   "max_part_shift_mm": {
-   "lower_wing": 0.349,
-   "upper_wing": 0.151
+   "lower_wing": 0.673,
+   "upper_wing": 0.213
   },
   "max_part_rotation_deg": {
-   "lower_wing": 0.585,
-   "upper_wing": 0.345
+   "lower_wing": 1.165,
+   "upper_wing": 0.244
   },
   "final_part_shift_mm": {
-   "lower_wing": 0.284,
-   "upper_wing": 0.101
+   "lower_wing": 0.619,
+   "upper_wing": 0.084
   },
   "max_bolt_backoff_deg": {
    "bolt_1": 0.0,
    "bolt_2": 0.001
   },
   "final_bolt_slide_change_mm": {
-   "bolt_1": 0.0044,
-   "bolt_2": 0.0292
+   "bolt_1": 0.0145,
+   "bolt_2": 0.0166
   },
   "bolts_still_in_their_holes": true,
   "max_propeller_turn_from_Y_deg": 0.004,
@@ -98,8 +98,8 @@
    2.17
   ],
   "clamp_force_N_after": {
-   "bolt_1": 46.97,
-   "bolt_2": 39.49
+   "bolt_1": 46.81,
+   "bolt_2": 36.28
   }
  },
  "propeller": {
@@ -117,20 +117,20 @@
  },
  "drop": {
   "part_shift_after_drop_mm": {
-   "lower_wing": 0.035,
-   "upper_wing": 0.015
+   "lower_wing": 0.042,
+   "upper_wing": 0.023
   },
   "part_rot_after_drop_deg": {
-   "lower_wing": 0.07,
-   "upper_wing": 0.008
+   "lower_wing": 0.071,
+   "upper_wing": 0.018
   },
-  "fuselage_pitch_on_table_deg": -11.26,
-  "fuselage_height_m": 0.1101
+  "fuselage_pitch_on_table_deg": -11.68,
+  "fuselage_height_m": 0.11
  },
  "sim": {
   "timestep_s": 0.001,
   "sim_time_s": 60.73,
-  "wall_time_s": 136.9,
+  "wall_time_s": 166.1,
   "warnings": 0,
   "mujoco": "4.1.0"
  },

@@ -17,7 +17,7 @@
      "offset_mm": 1.5,
      "expected": "goes in",
      "captured": true,
-     "tip_below_mouth_mm": 1.94,
+     "tip_below_mouth_mm": 1.95,
      "ok": true
     },
     {
@@ -57,7 +57,7 @@
      "offset_mm": 5.0,
      "expected": "stays out",
      "captured": false,
-     "tip_below_mouth_mm": 0.89,
+     "tip_below_mouth_mm": 0.9,
      "ok": true
     },
     {
@@ -65,7 +65,7 @@
      "offset_mm": 5.0,
      "expected": "stays out",
      "captured": false,
-     "tip_below_mouth_mm": -10.38,
+     "tip_below_mouth_mm": 1.8,
      "ok": true
     }
    ]
@@ -181,7 +181,7 @@
      "offset_mm": 0.0,
      "expected": "stays out",
      "captured": false,
-     "tip_below_mouth_mm": -5.84,
+     "tip_below_mouth_mm": -5.86,
      "ok": true
     },
     {

@@ -135,11 +135,11 @@
     "video_travel_while_driven_mm": 14.7
    },
    "roadster_middle": {
-    "sim_turns_per_s": 2.358,
+    "sim_turns_per_s": 2.357,
     "sim_mm_per_turn": 4.501,
     "sim_mm_per_s": 10.61,
-    "sim_seconds_thread_caught_to_seated": 2.08,
-    "sim_seconds_trigger_to_seated": 2.18,
+    "sim_seconds_thread_caught_to_seated": 2.09,
+    "sim_seconds_trigger_to_seated": 2.19,
     "sim_travel_while_driven_mm": 21.84,
     "sim_clutch_clicks_per_s": 15.8,
     "sim_spindle_rev_s_when_seated": 0.014,
@@ -150,11 +150,11 @@
     "sim_turns_per_s": 2.385,
     "sim_mm_per_turn": 4.502,
     "sim_mm_per_s": 10.74,
-    "sim_seconds_thread_caught_to_seated": 1.58,
-    "sim_seconds_trigger_to_seated": 1.67,
+    "sim_seconds_thread_caught_to_seated": 1.57,
+    "sim_seconds_trigger_to_seated": 1.66,
     "sim_travel_while_driven_mm": 16.81,
     "sim_clutch_clicks_per_s": 15.8,
-    "sim_spindle_rev_s_when_seated": 0.015,
+    "sim_spindle_rev_s_when_seated": 0.014,
     "video_seconds_to_seated": 1.4,
     "video_travel_while_driven_mm": 14.3
    },
@@ -171,21 +171,21 @@
     "video_travel_while_driven_mm": 11.2
    },
    "airplane_upper_wing": {
-    "sim_turns_per_s": 2.379,
-    "sim_mm_per_turn": 4.502,
-    "sim_mm_per_s": 10.71,
+    "sim_turns_per_s": 2.396,
+    "sim_mm_per_turn": 4.498,
+    "sim_mm_per_s": 10.78,
     "sim_seconds_thread_caught_to_seated": 0.73,
     "sim_seconds_trigger_to_seated": 0.81,
     "sim_travel_while_driven_mm": 7.3,
     "sim_clutch_clicks_per_s": 15.8,
-    "sim_spindle_rev_s_when_seated": 0.071,
+    "sim_spindle_rev_s_when_seated": 0.073,
     "video_seconds_to_seated": 0.85,
     "video_travel_while_driven_mm": 7.3
    }
   },
   "seconds_to_seated_sim_minus_video": {
    "roadster_rear": 0.08,
-   "roadster_middle": -0.02,
+   "roadster_middle": -0.01,
    "airplane_lower_wing": -0.27,
    "airplane_upper_wing": -0.12
   },
@@ -215,9 +215,9 @@
   },
   "tighten_hold_loosen": {
    "clamp_force_N_at_clutch_torque": {
-    "socket_rear": 45.5,
-    "socket_middle": 46.0,
-    "socket_front": 45.8
+    "socket_rear": 45.4,
+    "socket_middle": 46.1,
+    "socket_front": 45.7
    },
    "backoff_deg_in_3s_without_drill": {
     "socket_rear": 0.0,

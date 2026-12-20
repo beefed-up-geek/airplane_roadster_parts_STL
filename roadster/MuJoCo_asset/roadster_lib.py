@@ -10,8 +10,8 @@ Socket:   update(d) once per step before mj_step.
           - the screw coupling (slide = lead * hinge) switches on when the bolt reaches the first thread and is turned in
             the tightening direction, and off again when it is unscrewed past that point.
           - pulled out past the release distance, the bolt is let go and is a free body again.
-Sockets:  all sockets of the model + the bolt collision bookkeeping (bolts ghost through the part hulls only inside a
-          hole's entry funnel / while captured).
+Sockets:  all sockets of the model + the bolt collision bookkeeping (bolts ghost through the parts' collision shapes
+          only inside a hole's entry funnel / while captured).
 Hand:     mocap weld "hold_<body>" for scripted grasps of the parts and bolts.
 """
 import numpy as np, mujoco, json, os
@@ -195,6 +195,9 @@ class Sockets:
         self.bolts = {b: m.body(prefix + b).id for b in INFO["bolts"]}
         self.sockets = {s: Socket(m, d, s, self.bolts, prefix) for s in INFO["sockets"]}
         self.cgeoms = {b: [m.geom(f"{prefix}{b}_c_{k}").id for k in ("head", "flange", "shank")] for b in self.bolts}
+        # what a free bolt collides with: bit 1 (floor, drill, bolts, part shells) + bit 512 (the hulls that cover the holes).  A constant, not read
+        # from the model: update() switches these bits off in the model, and a second Sockets on the same model would read the switched-off value.
+        self.aff = {g: 1 | 512 for gl in self.cgeoms.values() for g in gl}
 
     def __getitem__(self, k): return self.sockets[k]
     def __iter__(self): return iter(self.sockets.values())
@@ -210,7 +213,7 @@ class Sockets:
         for s in self.sockets.values():
             s.update(d, free)
             if s.bolt in free: free.remove(s.bolt)
-        # bolt collisions with the part hulls: off while captured; shank + flange off inside a hole's entry funnel
+        # bolt collisions with the parts (shells and the hulls that cover the holes): off while captured; shank + flange off inside a hole's entry funnel
         for b, (gh, gf, gs) in self.cgeoms.items():
             st = 2
             if self.where(b) is not None: st = 0
@@ -224,9 +227,9 @@ class Sockets:
                     if (s.s_eng - 0.002 < sb < TIP + CAP["funnel_height_m"] and tip < s.max_off and tilt < s.max_tilt) or \
                        (s.cooldown > 0 and sb < TIP + 0.005 and lat < CAP["funnel_radius_m"] and tilt < 30.0 and sb > s.s_eng - 0.002):
                         st = 1; break
-            self.m.geom_conaffinity[gh] = 1 if st == 2 else 0      # the head sinks into a recess of the seat / trunk lid
-            self.m.geom_conaffinity[gf] = 1 if st == 2 else 0
-            self.m.geom_conaffinity[gs] = 1 if st == 2 else 0
+            self.m.geom_conaffinity[gh] = self.aff[gh] if st == 2 else 0      # the head sinks into a recess of the seat / trunk lid
+            self.m.geom_conaffinity[gf] = self.aff[gf] if st == 2 else 0
+            self.m.geom_conaffinity[gs] = self.aff[gs] if st == 2 else 0
 
     def assemble(self, d, tight=True):
         """Put the body, seat, trunk lid and the three bolts into the assembled pose on the chassis (which stays where

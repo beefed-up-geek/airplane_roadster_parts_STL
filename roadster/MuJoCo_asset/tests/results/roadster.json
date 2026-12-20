@@ -5,7 +5,7 @@
    "turns_total": 3.21,
    "time_s": 2.14,
    "travel_mm": 14.46,
-   "seat_gap_mm": -0.133,
+   "seat_gap_mm": -0.132,
    "time_trigger_to_seated_s": 1.49,
    "time_thread_caught_to_seated_s": 1.38,
    "spindle_rev_s_while_driving": 2.364,
@@ -14,39 +14,39 @@
    "clutch_clicks_per_s": 15.8,
    "spindle_rev_s_when_seated": 0.015,
    "time_held_after_seated_s": 0.65,
-   "clamp_force_N": 46.1
+   "clamp_force_N": 45.4
   },
   "bolt_2": {
    "socket": "socket_middle",
-   "turns_total": 4.86,
-   "time_s": 2.83,
+   "turns_total": 4.87,
+   "time_s": 2.84,
    "travel_mm": 21.87,
-   "seat_gap_mm": -0.058,
-   "time_trigger_to_seated_s": 2.18,
-   "time_thread_caught_to_seated_s": 2.08,
-   "spindle_rev_s_while_driving": 2.358,
+   "seat_gap_mm": -0.056,
+   "time_trigger_to_seated_s": 2.19,
+   "time_thread_caught_to_seated_s": 2.09,
+   "spindle_rev_s_while_driving": 2.357,
    "bolt_travel_speed_mm_s": 10.61,
    "mm_per_turn": 4.501,
    "clutch_clicks_per_s": 15.8,
    "spindle_rev_s_when_seated": 0.014,
    "time_held_after_seated_s": 0.65,
-   "clamp_force_N": 44.64
+   "clamp_force_N": 43.99
   },
   "bolt_3": {
    "socket": "socket_front",
    "turns_total": 3.56,
-   "time_s": 2.33,
+   "time_s": 2.32,
    "travel_mm": 16.82,
-   "seat_gap_mm": -0.033,
-   "time_trigger_to_seated_s": 1.67,
-   "time_thread_caught_to_seated_s": 1.58,
+   "seat_gap_mm": -0.032,
+   "time_trigger_to_seated_s": 1.66,
+   "time_thread_caught_to_seated_s": 1.57,
    "spindle_rev_s_while_driving": 2.385,
    "bolt_travel_speed_mm_s": 10.74,
    "mm_per_turn": 4.502,
    "clutch_clicks_per_s": 15.8,
-   "spindle_rev_s_when_seated": 0.015,
+   "spindle_rev_s_when_seated": 0.014,
    "time_held_after_seated_s": 0.66,
-   "clamp_force_N": 49.31
+   "clamp_force_N": 45.86
   }
  },
  "loose_parts": {
@@ -72,43 +72,43 @@
    "rot_deg": 0.271
   },
   "seat": {
-   "shift_mm": 0.63,
-   "rot_deg": 0.849
+   "shift_mm": 0.479,
+   "rot_deg": 0.87
   },
   "trunk_lid": {
-   "shift_mm": 0.322,
-   "rot_deg": 0.001
+   "shift_mm": 0.178,
+   "rot_deg": 0.021
   }
  },
  "assembled_vs_reference_pose": {
   "body": {
-   "shift_mm": 0.28,
-   "rot_deg": 0.293
+   "shift_mm": 0.309,
+   "rot_deg": 0.295
   },
   "seat": {
-   "shift_mm": 0.436,
-   "rot_deg": 0.218
+   "shift_mm": 0.349,
+   "rot_deg": 0.416
   },
   "trunk_lid": {
-   "shift_mm": 0.377,
-   "rot_deg": 0.229
+   "shift_mm": 0.092,
+   "rot_deg": 0.209
   }
  },
  "flip_shake": {
   "max_part_shift_mm": {
-   "body": 0.551,
-   "seat": 0.19,
-   "trunk_lid": 0.361
+   "body": 0.474,
+   "seat": 0.181,
+   "trunk_lid": 0.098
   },
   "max_part_rotation_deg": {
-   "body": 0.367,
-   "seat": 0.358,
-   "trunk_lid": 0.335
+   "body": 0.315,
+   "seat": 0.234,
+   "trunk_lid": 0.099
   },
   "final_part_shift_mm": {
-   "body": 0.076,
-   "seat": 0.113,
-   "trunk_lid": 0.358
+   "body": 0.027,
+   "seat": 0.135,
+   "trunk_lid": 0.063
   },
   "max_bolt_backoff_deg": {
    "bolt_1": 0.0,
@@ -116,9 +116,9 @@
    "bolt_3": 0.0
   },
   "final_bolt_slide_change_mm": {
-   "bolt_1": 0.0029,
-   "bolt_2": -0.0012,
-   "bolt_3": 0.0
+   "bolt_1": -0.0001,
+   "bolt_2": -0.0014,
+   "bolt_3": -0.0
   },
   "bolts_still_in_their_posts": true,
   "shake_peak_accel_g": [
@@ -126,9 +126,9 @@
    2.17
   ],
   "clamp_force_N_after": {
-   "bolt_1": 47.67,
-   "bolt_2": 43.72,
-   "bolt_3": 49.31
+   "bolt_1": 46.91,
+   "bolt_2": 42.88,
+   "bolt_3": 45.86
   }
  },
  "free_wheel": {
@@ -137,13 +137,13 @@
  },
  "drop": {
   "part_shift_after_drop_mm": {
-   "body": 0.009,
-   "seat": 0.003,
+   "body": 0.012,
+   "seat": 0.002,
    "trunk_lid": 0.001
   },
   "part_rot_after_drop_deg": {
-   "body": 0.008,
-   "seat": 0.009,
+   "body": 0.005,
+   "seat": 0.001,
    "trunk_lid": 0.001
   },
   "chassis_height_m": -0.00021,
@@ -164,18 +164,18 @@
    "wheel_rl": 0.0041,
    "wheel_rr": 0.0041
   },
-  "sideways_drift_mm": 0.07,
+  "sideways_drift_mm": -0.03,
   "still_moving_m_s": 0.654,
   "part_shift_mm": {
-   "body": 0.07,
-   "seat": 0.101,
-   "trunk_lid": 0.361
+   "body": 0.025,
+   "seat": 0.143,
+   "trunk_lid": 0.085
   }
  },
  "sim": {
   "timestep_s": 0.001,
   "sim_time_s": 70.07,
-  "wall_time_s": 195.6,
+  "wall_time_s": 313.0,
   "warnings": 0,
   "mujoco": "4.1.0"
  },
@@ -226,7 +226,7 @@
    "drill: bolt_2 clamps the seat to the middle post"
   ],
   [
-   32.18,
+   32.21,
    "1. \uc870\ub9bd / Assembly",
    "bolt_3 into the front post"
   ],

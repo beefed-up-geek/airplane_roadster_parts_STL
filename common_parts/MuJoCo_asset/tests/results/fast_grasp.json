@@ -568,5 +568,5 @@
  },
  "gripper": "PiPER hand (Menagerie geometry, finger mass 26.5 g, armature 5 g, rigid jaw stops and coupling); 1.2 kg wrist welded (solref 4 ms) to a mocap target",
  "mujoco": "4.1.0",
- "wall_time_s": 10.1
+ "wall_time_s": 9.3
 }
