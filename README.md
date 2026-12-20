@@ -91,7 +91,7 @@ python view.py ../../roadster/MuJoCo_asset/scene.xml --assembled  # 조립된 �
 - 앞유리는 넣지 않았습니다.
 
 ### `common_parts/`
-- `STL/`: `bolt`(피치 4.5 mm 오른나사, 바깥지름 12.26 mm, 머리에 십자 홈), `drill`
+- `STL/`: `bolt`(피치 4.5 mm 오른나사, 바깥지름 12.26 mm, 머리에 십자 홈), `drill`, `bolt_stand`(볼트 3개를 머리가 위로 오게 세워 두는 거치대)
 - `MuJoCo_asset/`: `drill.xml`, `drill_lib.py`, `view.py`, 볼트·드릴 메쉬
 
 ## 검증
