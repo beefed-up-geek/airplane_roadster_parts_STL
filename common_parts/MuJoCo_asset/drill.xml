@@ -6,7 +6,7 @@
 <default class="dr">
   <default class="dr_visual"><geom type="mesh" contype="0" conaffinity="0" group="2" density="0"/></default>
   <default class="dr_col"><geom contype="1" conaffinity="1" group="3" density="0" friction="0.5 0.01 0.0005" rgba=".2 .6 .9 .3"/></default>
-  <default class="dr_bit"><geom contype="4" conaffinity="4" group="3" density="0" priority="1" friction="0.5 0.01 0.0005" solref="0.002 1" solimp="0.99 0.999 0.0005" rgba="1 .8 0 .5"/></default>
+  <default class="dr_bit"><geom contype="4" conaffinity="4" group="3" density="0" priority="1" friction="0.3 0.01 0.0005" solref="0.002 1" solimp="0.99 0.999 0.0005" rgba="1 .8 0 .5"/></default>
   <default class="dr_foam"><geom contype="8" conaffinity="1" group="3" density="0" priority="1" condim="6" friction="1.1 0.02 0.002" solref="0.002 1" solimp="0.99 0.999 0.0005"/></default>
 </default></default>
   <asset>
@@ -145,14 +145,12 @@
     <geom class="dr_visual" mesh="drill_drill_rotor_yellow" rgba="0.9412 0.6902 0.1373 1"/>
     <geom class="dr_col" name="drill_collar" type="cylinder" size="0.011 0.012" pos="-0.062 0 0" quat="0.7071068 0 0.7071068 0"/>
     <geom class="dr_col" name="drill_shank" type="cylinder" size="0.0080 0.014" pos="-0.031 0 0" quat="0.7071068 0 0.7071068 0"/>
-    <geom class="dr_bit" name="drill_bit_w0a" type="box" size="0.00212 0.00420 0.00050" pos="-0.00216518 -0.000313643 0.000360805" quat="0.9234320 0.3452571 0.1569333 0.0586750"/>
-    <geom class="dr_bit" name="drill_bit_w0b" type="box" size="0.00212 0.00420 0.00050" pos="-0.00216518 0.000313643 -0.000360805" quat="0.9234320 0.3452571 -0.1569333 -0.0586750"/>
-    <geom class="dr_bit" name="drill_bit_w1a" type="box" size="0.00212 0.00420 0.00050" pos="-0.00216518 -0.000360805 -0.000313643" quat="0.4088314 0.8970987 0.0694792 0.1524581"/>
-    <geom class="dr_bit" name="drill_bit_w1b" type="box" size="0.00212 0.00420 0.00050" pos="-0.00216518 0.000360805 0.000313643" quat="0.4088314 0.8970987 -0.0694792 -0.1524581"/>
-    <geom class="dr_bit" name="drill_bit_00" type="box" size="0.00110 0.00440 0.00165" pos="-0.00490 0 0" quat="0.9366722 0.3502074 0.0000000 0.0000000"/>
-    <geom class="dr_bit" name="drill_bit_01" type="box" size="0.00110 0.00440 0.00165" pos="-0.00490 0 0" quat="0.4146932 0.9099613 0.0000000 0.0000000"/>
-    <geom class="dr_bit" name="drill_bit_10" type="box" size="0.00100 0.00580 0.00165" pos="-0.00700 0 0" quat="0.9366722 0.3502074 0.0000000 0.0000000"/>
-    <geom class="dr_bit" name="drill_bit_11" type="box" size="0.00100 0.00580 0.00165" pos="-0.00700 0 0" quat="0.4146932 0.9099613 0.0000000 0.0000000"/>
+    <!-- cross bit tip: each wing is a V (25 deg flanks, 1 mm at the tip): in the straight-walled cross recess it bears on
+         the rim with its sloped flank, so driving torque pushes the bit back out (cam-out) unless the drill is pressed -->
+    <geom class="dr_bit" name="drill_bit_v0a" type="box" size="0.00276 0.00440 0.00050" pos="-0.0027113 -0.0007955 0.0009152" quat="-0.0757988 0.2027330 -0.3419061 0.9144693"/>
+    <geom class="dr_bit" name="drill_bit_v0b" type="box" size="0.00276 0.00440 0.00050" pos="-0.0027113 0.0007955 -0.0009152" quat="0.2027330 0.0757988 0.9144693 0.3419061"/>
+    <geom class="dr_bit" name="drill_bit_v1a" type="box" size="0.00276 0.00440 0.00050" pos="-0.0027113 -0.0009152 -0.0007955" quat="0.1969517 -0.0897560 0.8883916 -0.4048634"/>
+    <geom class="dr_bit" name="drill_bit_v1b" type="box" size="0.00276 0.00440 0.00050" pos="-0.0027113 0.0009152 0.0007955" quat="0.0897560 0.1969517 0.4048634 0.8883916"/>
     <geom class="dr_bit" name="drill_bit_20" type="box" size="0.00200 0.00720 0.00165" pos="-0.01000 0 0" quat="0.9366722 0.3502074 0.0000000 0.0000000"/>
     <geom class="dr_bit" name="drill_bit_21" type="box" size="0.00200 0.00720 0.00165" pos="-0.01000 0 0" quat="0.4146932 0.9099613 0.0000000 0.0000000"/>
     <geom class="dr_bit" name="drill_bit_30" type="box" size="0.00175 0.00800 0.00165" pos="-0.01375 0 0" quat="0.9366722 0.3502074 0.0000000 0.0000000"/>
